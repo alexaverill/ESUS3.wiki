@@ -14,4 +14,4 @@ Once you have your databases setup upload and unpack the zip file from step one.
 Next navigate to install.php in each directory that you unpacked files into and enter the information to each box in the install dialog.
 
 Once you have added a new administrator account delete install.php and new_admin.php from each directory.
-Contact GitHub API Training Shop Blog About
+
